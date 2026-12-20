@@ -26,6 +26,13 @@ and keep the tools they need up to date. For Windows and Linux, with an app for 
 
 </div>
 
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="screenshots/overview-light.png">
+<img src="screenshots/overview.png" alt="NEXD's overview: what runs, what needs attention, the containers and the projects edited last" width="900">
+</picture>
+</p>
+
 <br>
 
 NEXD finds the projects in your workspace folders and knows what each one is: a Node.js app, Spring Boot, .NET, Python, Go, a Docker compose stack, or several of them linked together. You get one place for what you otherwise do in a handful of terminals.
@@ -89,11 +96,45 @@ Tickets, notes and saved commands per project, kept on your computer.
 </td>
 <td width="50%" valign="top">
 
+### Web servers
+
+Nginx and Apache, the system's, in Docker or NEXD's own: sites from a form, HTTPS with a local certificate or Let's Encrypt, a project served at `name.localhost`, and their logs.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### Yours alone
 
 Nothing leaves your computer except what you ask for, like pushing to Git. Tokens and passwords stay in the system keychain, never in a file.
 
 </td>
+</tr>
+</table>
+
+## What it looks like
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/projects.png" alt="The projects, each with its languages, its Git status and a button that starts it"><br><sub><b>Projects</b>: what each one is, its Git status, and one button to start it</sub></td>
+<td width="50%" valign="top"><img src="screenshots/run.png" alt="A dev server's output next to the project's scripts"><br><sub><b>Run</b>: a project's scripts, and the dev server in its own terminal</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/git.png" alt="The changed files and the diff of one, with a tick for each part"><br><sub><b>Git</b>: changes, down to the part of a file that goes into the commit</sub></td>
+<td width="50%" valign="top"><img src="screenshots/git-history.png" alt="The history of a branch"><br><sub><b>History</b>: commits and branches</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/docker.png" alt="Containers, grouped by compose project, with CPU and memory"><br><sub><b>Docker</b>: containers and compose stacks</sub></td>
+<td width="50%" valign="top"><img src="screenshots/databases.png" alt="A PostgreSQL database with its connection, tables and a query"><br><sub><b>Databases</b>: the connection, the tables and a query</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/webservers.png" alt="An Nginx server with its sites"><br><sub><b>Web servers</b>: Nginx and Apache, their sites and what they do right now</sub></td>
+<td width="50%" valign="top"><img src="screenshots/tickets.png" alt="Tickets of all projects, one of them open"><br><sub><b>Tickets</b>: bugs, features and tasks of all projects</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/tools.png" alt="The installed languages and tools with their versions"><br><sub><b>Tools</b>: what is installed, in which version, and what is missing</sub></td>
+<td width="50%" valign="top"><img src="screenshots/new-project.png" alt="The page that makes a new project"><br><sub><b>New project</b>: from a template, a repository or a folder</sub></td>
 </tr>
 </table>
 
