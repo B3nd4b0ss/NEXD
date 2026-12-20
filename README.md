@@ -17,12 +17,12 @@ and keep the tools they need up to date. For Windows and Linux, with an app for 
 </p>
 
 <p>
-<a href="https://github.com/B3nd4b0ss/NEXD/releases/download/v0.0.5-beta/NEXD-0.0.5-beta-windows-setup.exe"><img src=".github/readme/download-windows.svg" height="56" alt="Download NEXD 0.0.5-beta for Windows"></a>&nbsp;&nbsp;
-<a href="https://github.com/B3nd4b0ss/NEXD/releases/download/v0.0.5-beta/NEXD-0.0.5-beta-linux-x64.tar.gz"><img src=".github/readme/download-linux.svg" height="56" alt="Download NEXD 0.0.5-beta for Linux"></a>&nbsp;&nbsp;
-<a href="https://github.com/B3nd4b0ss/NEXD/releases/download/v0.0.5-beta/NEXD-0.0.5-beta-android-arm64.apk"><img src=".github/readme/download-android.svg" height="56" alt="Download NEXD 0.0.5-beta for Android"></a>
+<a href="https://github.com/B3nd4b0ss/NEXD/releases/download/v0.0.6-beta/NEXD-0.0.6-beta-windows-setup.exe"><img src=".github/readme/download-windows.svg" height="56" alt="Download NEXD 0.0.6-beta for Windows"></a>&nbsp;&nbsp;
+<a href="https://github.com/B3nd4b0ss/NEXD/releases/download/v0.0.6-beta/NEXD-0.0.6-beta-linux-x64.tar.gz"><img src=".github/readme/download-linux.svg" height="56" alt="Download NEXD 0.0.6-beta for Linux"></a>&nbsp;&nbsp;
+<a href="https://github.com/B3nd4b0ss/NEXD/releases/download/v0.0.6-beta/NEXD-0.0.6-beta-android-arm64.apk"><img src=".github/readme/download-android.svg" height="56" alt="Download NEXD 0.0.6-beta for Android"></a>
 </p>
 
-<p><sub>Version <b>0.0.5-beta</b> (beta), 7 December 2026 &nbsp;·&nbsp; <a href="https://github.com/B3nd4b0ss/NEXD/releases/tag/v0.0.5-beta">Release notes</a> &nbsp;·&nbsp; <a href="https://github.com/B3nd4b0ss/NEXD/releases">All versions</a> &nbsp;·&nbsp; <a href="https://github.com/B3nd4b0ss/NEXD/releases/download/v0.0.5-beta/SHA256SUMS.txt">Checksums</a></sub></p>
+<p><sub>Version <b>0.0.6-beta</b> (beta), 20 December 2026 &nbsp;·&nbsp; <a href="https://github.com/B3nd4b0ss/NEXD/releases/tag/v0.0.6-beta">Release notes</a> &nbsp;·&nbsp; <a href="https://github.com/B3nd4b0ss/NEXD/releases">All versions</a> &nbsp;·&nbsp; <a href="https://github.com/B3nd4b0ss/NEXD/releases/download/v0.0.6-beta/SHA256SUMS.txt">Checksums</a></sub></p>
 
 </div>
 
@@ -142,15 +142,15 @@ Nothing leaves your computer except what you ask for, like pushing to Git. Token
 
 Download the build for your system with the buttons at the top, or from the [releases](https://github.com/B3nd4b0ss/NEXD/releases).
 
-**Windows 10 and 11.** Run `NEXD-0.0.5-beta-windows-setup.exe`. It installs for your user only (no administrator rights) in `%LOCALAPPDATA%\Programs\NEXD`. The builds are not code-signed yet, so SmartScreen asks once: **More info → Run anyway**.
+**Windows 10 and 11.** Run `NEXD-0.0.6-beta-windows-setup.exe`. It installs for your user only (no administrator rights) in `%LOCALAPPDATA%\Programs\NEXD`. The builds are not code-signed yet, so SmartScreen asks once: **More info → Run anyway**.
 
-**Linux (x64, Ubuntu 22.04 or newer).** Unpack `NEXD-0.0.5-beta-linux-x64.tar.gz` where you want to keep it and run `./install-launcher.sh` once, which adds NEXD to the application menu. On Debian and Ubuntu it needs:
+**Linux (x64, Ubuntu 22.04 or newer).** Unpack `NEXD-0.0.6-beta-linux-x64.tar.gz` where you want to keep it and run `./install-launcher.sh` once, which adds NEXD to the application menu. On Debian and Ubuntu it needs:
 
 ```bash
 sudo apt install libgtk-3-0 libayatana-appindicator3-1 libsecret-tools libglib2.0-bin xdg-utils
 ```
 
-**Android phone (Android 11 or newer), the app for NEXD on your computer.** Download `NEXD-0.0.5-beta-android-arm64.apk` on the phone (`-android-arm.apk` for an older phone) and open it; Android asks once whether your browser may install apps. Then in NEXD on the computer: **Settings → Remote access**, switch it on and **Pair a phone**, and scan the code with the app. The phone talks to your computer and nothing else: no account, no server in between.
+**Android phone (Android 11 or newer), the app for NEXD on your computer.** Download `NEXD-0.0.6-beta-android-arm64.apk` on the phone (`-android-arm.apk` for an older phone) and open it; Android asks once whether your browser may install apps. Then in NEXD on the computer: **Settings → Remote access**, switch it on and **Pair a phone**, and scan the code with the app. The phone talks to your computer and nothing else: no account, no server in between.
 
 **macOS.** Not supported.
 
@@ -163,6 +163,29 @@ NEXD looks for a new release when it starts and every six hours, and installs it
 ## What's new
 
 <details open>
+<summary><b>0.0.6-beta</b> &nbsp;·&nbsp; 20 December 2026 &nbsp;·&nbsp; beta</summary>
+
+- Projects: a folder shown as one project (such as `Schule`) also shows the folders inside it that are no programming project: a school module with only documents, or cloud-init files. They stand next to the projects of the same folder, marked "Folder", and open like a project. "Show the folders that are not projects too", on the folder's Projects tab and for each folder under Settings → Folders with projects, switches it; it is on for folders shown as one, off for those whose projects are shown separately. The phone app shows them too.
+- Phone app: a long press on a command also switches "Restart when it crashes", "Keep running when NEXD quits" and "Start with NEXD" ("Control"). With "Shell", the line in "Run a command" can be saved as a command of the project, and a saved one deleted.
+- Phone app: a run's output can be searched, and fills the screen when the phone is turned sideways.
+- Phone app: ports you add for a project on the computer (its Settings tab → "Ports for the phone"), such as a database tool in a container, open on the phone like the websites its runs serve. They can only be added on the computer, and stay out of the settings export.
+- Web servers: a server's head shows the errors of its last hour (errors in its logs, requests that failed with a 5xx; a page that is not there does not count) and the certificates that run out within three weeks. Where its configuration has nginx's `stub_status` or Apache's `server-status` (Debian and Ubuntu switch that on), it also shows what the server does right now: connections or busy workers, and requests a second.
+- Web servers: a path of a site ("Other paths") can serve a folder of its own, such as `/docs`, next to paths that are passed on. With Apache the longest path that fits a request now takes it, whatever the order in the form, as with nginx.
+- Web servers on Linux: a site's form says when the server's user cannot read the site's folder (home folders are closed to others since Ubuntu 21.04, which ends in "403 Forbidden"), and "Let it read" gives that user alone what is missing, with `setfacl`, shown before it runs. Where SELinux is on (Fedora, RHEL and their like), it says the commands a reverse proxy or a folder outside `/var/www` needs.
+- Web servers: "Errors only" also finds the errors in an access log written as JSON.
+- Web servers: "Show connections and requests" adds a status page to a server whose configuration has none: a file of its own, on a port from 8099 up that answers this computer only. "Remove the status page" takes it out again. Not for a server in Docker.
+- Web servers: a site can have further names ("Further names" in its form), such as `www.example.com` next to `example.com`. Its certificate is for all of them, a local one as well as Let's Encrypt's, and a name added later gets a new certificate; the names that need it go into the hosts file.
+- Phone app: a ticket's description is shown as Markdown, as on the computer. Links open in the phone's browser; pictures in it are not loaded, only named.
+- Linux: on a screen at 200%, the window opened at half its size (Settings → "Window opens" → as a window).
+- Web servers on Linux: NEXD's own Nginx starts on Ubuntu 22.04 and Debian also when the system's Nginx has modules switched on, which Ubuntu 22.04's has from the start.
+- Web servers on Linux: the logs of a stopped server in Docker are kept from growing too, as those of a running one.
+- Tools: the version of Debian's and Ubuntu's Maven is shown without stray characters.
+- Tickets, on the computer and in the phone app: the boxes of a task list (`- [ ]`) can be seen in the dark theme.
+
+<sub><a href="https://github.com/B3nd4b0ss/NEXD/releases/tag/v0.0.6-beta">Downloads and checksums of 0.0.6-beta</a></sub>
+</details>
+
+<details>
 <summary><b>0.0.5-beta</b> &nbsp;·&nbsp; 7 December 2026 &nbsp;·&nbsp; beta</summary>
 
 - Remote access and NEXD's phone app (Android, new): Settings → Remote access lets a phone connect to this computer, off unless you switch it on. A phone is paired once with a QR code and a password, and logs in with a key of its own and your fingerprint after that; it shows the projects, what runs and its output as it comes, each project's Git status and the containers. A phone set to "Control" (Settings → Remote access) also starts and stops projects, commands, run groups and maintenance tasks, types into a run, and opens the websites runs serve, carried through its connection to the phone's own `localhost`; the app tells about crashes, finished tasks and websites that are up, also while it is closed if it stays connected. Git works from the phone too: diffs, history, branches and pull requests with their checks, and with "Control" commit, push, pull, branches, stash and the ways out of a conflict; files that may hold secrets (`.env`, keys) never go to the phone. Docker and ports too: containers with their live logs, start, stop and restart, compose projects up and down, a project's databases, and what listens on which port, with freeing one. The app is in every release (Settings → Remote access → "Get the phone app"), and keeps itself up to date: it installs an update only when it is signed with NEXD's release key. No account and no server in between: the phone reaches the computer on the same network or through your own VPN. The app is built from `mobile/` (see the README).
